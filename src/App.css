@@ -1,0 +1,18 @@
+.page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  text-align: left;
+  font-family: system-ui, sans-serif;
+}
+
+.tagline {
+  opacity: 0.7;
+}
+
+.card {
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
