@@ -19,7 +19,7 @@ function App() {
 
       <section>
         <h2>About</h2>
-        <p>I work in cloud support, handling and reporting on support tickets across multiple client environments. I'm building hands-on DevOps skills, starting with Docker and moving on to CI/CD, Terraform and AWS, and I share what I build here as I go. I'm open to cloud and DevOps roles. </p>
+        <p>I work in cloud support, handling and reporting on support tickets across multiple client environments. I'm building hands-on DevOps skills, starting with Docker and moving on to CI/CD, Terraform and AWS, and I share what I build here as I go. I'm open to cloud and DevOps roles. Open to questions </p>
       </section>
 
       <section>
