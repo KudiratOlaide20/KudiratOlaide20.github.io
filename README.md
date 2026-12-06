@@ -18,3 +18,7 @@ This creates a `dist` folder of static files.
 ## Projects shown on the site
 
 - MiniBank: Docker Lab
+
+- My personal portfolio site, built with React and Vite. Live at https://kudiratolaide20.github.io/
+
+It is deployed to GitHub Pages by a GitHub Actions workflow on every push to `main`.
