@@ -5,11 +5,12 @@ const projects = [
     title: 'Portfolio Site: CI/CD with GitHub Actions',
     description:
       'This site. Built with React and Vite and deployed automatically to GitHub Pages by a GitHub Actions pipeline on every push to main.',
-    links: [
+        links: [
       {
-        label: 'Source on GitHub',
-        url: 'https://github.com/KudiratOlaide20/KudiratOlaide20.github.io',
+        label: 'Write-up and notes',
+        url: 'https://github.com/KudiratOlaide20/minibank/blob/main/MY-NOTES.md',
       },
+      { label: 'Images on Docker Hub', url: 'https://hub.docker.com/u/kudirat' },
     ],
   },
   {
