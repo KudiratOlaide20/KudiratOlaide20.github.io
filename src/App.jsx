@@ -5,19 +5,22 @@ const projects = [
     title: 'Portfolio Site: CI/CD with GitHub Actions',
     description:
       'This site. Built with React and Vite and deployed automatically to GitHub Pages by a GitHub Actions pipeline on every push to main.',
-        links: [
+    links: [
       {
-        label: 'Write-up and notes',
-        url: 'https://github.com/KudiratOlaide20/minibank/blob/main/MY-NOTES.md',
+        label: 'Source on GitHub',
+        url: 'https://github.com/KudiratOlaide20/KudiratOlaide20.github.io',
       },
-      { label: 'Images on Docker Hub', url: 'https://hub.docker.com/u/kudirat' },
     ],
   },
   {
     title: 'MiniBank: Docker Lab',
     description:
-      'Ran and debugged a six-service banking app with Docker Compose: APIs, database, queue and frontend. Pushed the images to Docker Hub.',
+      'Ran, debugged and documented a six-service banking app with Docker Compose, and built a GitHub Actions pipeline that builds and publishes its images to Docker Hub.',
     links: [
+      {
+        label: 'Write-up and notes',
+        url: 'https://github.com/KudiratOlaide20/minibank/blob/main/MY-NOTES.md',
+      },
       { label: 'Images on Docker Hub', url: 'https://hub.docker.com/u/kudirat' },
     ],
   },
